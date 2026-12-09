@@ -2,6 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![Build checks](https://github.com/2pi-expressions/gradle-strict-dependencies/actions/workflows/check.yml/badge.svg)](https://github.com/2pi-expressions/gradle-strict-dependencies/actions/workflows/check.yml)
+[![Gradle Plugin Portal](https://img.shields.io/gradle-plugin-portal/v/com.2pi-expressions.gradle.strict-dependencies?label=Gradle%20Plugin%20Portal)](https://plugins.gradle.org/plugin/com.2pi-expressions.gradle.strict-dependencies)
 
 Source should compile only against what its project declares and what those declarations deliberately pass on.
 Ordinary Gradle resolution also places much of a dependency's own dependency graph on the compiler classpath. That
