@@ -40,7 +40,7 @@ failed, when a declaration is the right fix, and how to reproduce a surprising
 result. The design and evidence are written down for that purpose. The release
 workflow is set up to stage a versioned plugin for inspection so the tested
 package can be the one people apply to their builds.
-[How the plugin works](design.md) · [Build and release](releasing.md)
+[How the plugin works](design.md) · [Build and release](contributors/releasing.md)
 
 ## What I hope others get from it
 

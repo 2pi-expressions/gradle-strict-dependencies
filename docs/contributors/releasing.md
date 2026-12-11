@@ -5,7 +5,7 @@ repository’s release job after the checks pass.
 
 Use JDK 25 for the source build and Javadoc. Use Temurin 25 for the published Javadoc.
 
-Pin each sibling in [build-inputs.json](../build-inputs.json) to its reviewed Git commit and commit
+Pin each sibling in [build-inputs.json](../../build-inputs.json) to its reviewed Git commit and commit
 those pins before computing the tag. Keep the pins on `main` and advance them in reviewed changes.
 The release job records the resolved commits with its artifacts.
 
@@ -49,13 +49,13 @@ The `check` task generates these pages locally. The plugin publication carries t
 
 ## Source notices
 
-For this release, use the project authors and the year in [NOTICE](../NOTICE)
+For this release, use the project authors and the year in [NOTICE](../../NOTICE)
 in new SPDX headers for project source. Keep dates already attached to existing
 work. Review the first-publication year when publishing new work, and preserve
 a file's attribution when moving or renaming it. Keep upstream notices and
 licenses with the code they apply to.
 
-[REUSE.toml](../REUSE.toml) applies repository-level metadata to files whose bytes need to stay
+[REUSE.toml](../../REUSE.toml) applies repository-level metadata to files whose bytes need to stay
 exact, such as formatter fixtures, and files without a suitable comment syntax.
 Use the REUSE tool to annotate new source and check a clean source checkout.
 

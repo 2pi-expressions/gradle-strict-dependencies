@@ -128,7 +128,7 @@ See [`docs/design.md`](docs/design.md) for the mechanism, limits and rejected sh
 
 ## Development setup
 
-Use JDK 25 for the source build. See the [release guide](docs/releasing.md) for the Javadoc toolchain.
+Use JDK 25 for the source build. See the [release guide](docs/contributors/releasing.md) for the Javadoc toolchain.
 Put the required checkouts in one parent directory under these names.
 
 ```text
@@ -164,4 +164,4 @@ import in the build with the plugin; that expected nested failure is a passing o
 
 [How Gradle Strict Dependencies came to be](docs/provenance.md)
 
-[Build and release](docs/releasing.md)
+[Build and release](docs/contributors/releasing.md)
